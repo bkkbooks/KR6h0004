@@ -1,0 +1,278 @@
+canonical_identifier: bkk:krp/KR6h0004/T/v1
+canonical_location: https://kanripo.org/bkk/KR6h0004/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說海意菩薩所問淨印法門經
+  identifiers:
+    krp: KR6h0004
+    cbeta: T13n0400
+    cbeta_old_id: T13n0400
+    authorityid: CA0001308
+    json_key: T0400
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T13/T13n0400.xml
+    old_id: T13n0400
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6h0004_000-T.yaml, hash: 'sha256:95f72dcd6da9aae1d40cd0fc9c363d256d7e43b07cbb8f1af280bbb442650707'}
+  - {seq: 1, filename: KR6h0004_001-T.yaml, hash: 'sha256:7b328ffa4e72bef273df85682e5dade869c5ee5c79b9d5cc2da8630899f3b4d1'}
+  - {seq: 2, filename: KR6h0004_002-T.yaml, hash: 'sha256:76bddf33f2ff53dadd646cad5106ceae57b63d65a691ec1976fbffc0744528d2'}
+  - {seq: 3, filename: KR6h0004_003-T.yaml, hash: 'sha256:e731a33a675c408da9b8f20e7e1534e8c18f4f5587ddb6753f9be4fe79f23e7d'}
+  - {seq: 4, filename: KR6h0004_004-T.yaml, hash: 'sha256:03eb38b27c3ffe3234abed5e68486a305a169fd5d5360cbb82a8564f9f9da3aa'}
+  - {seq: 5, filename: KR6h0004_005-T.yaml, hash: 'sha256:fc9f1cc835914981bc1ecbce2066cd6caa1da2c2b1639cec2c716c752a818d7d'}
+  - {seq: 6, filename: KR6h0004_006-T.yaml, hash: 'sha256:7620c84ed5b75a7bdd10404c4b62786d3166bc8bb67c3468a6122510bb15d9b7'}
+  - {seq: 7, filename: KR6h0004_007-T.yaml, hash: 'sha256:048aeb4496ca9820d2c955037e5e46df8d2ac7ff0e45f52cd74187e115b4ebcd'}
+  - {seq: 8, filename: KR6h0004_008-T.yaml, hash: 'sha256:b0bc37ff20fb6f3bd8cc005041edd4582b144bddfb6e4ee302ad5e3be90d809b'}
+  - {seq: 9, filename: KR6h0004_009-T.yaml, hash: 'sha256:e21aca902bb457a29803bf7ced734c806d70ec537e72e71b9d0476fc1c304880'}
+  - {seq: 10, filename: KR6h0004_010-T.yaml, hash: 'sha256:93b69aaf800666e62eb7c9dc9d96a6de53efb363a2de2beb7da4f3568fb1d46d'}
+  - {seq: 11, filename: KR6h0004_011-T.yaml, hash: 'sha256:264f3dcedf781835fe735b63ee4248d59b2f21d83063b34b7de3feeeb5ca2381'}
+  - {seq: 12, filename: KR6h0004_012-T.yaml, hash: 'sha256:ddb1102de2c04128699700ff6ffdff0463ac849cbde295b74056c78168fa8ac4'}
+  - {seq: 13, filename: KR6h0004_013-T.yaml, hash: 'sha256:0a448d604d9bf11e33c86f5fd52e63e46d6458ce2a643ac482f71c578df3169a'}
+  - {seq: 14, filename: KR6h0004_014-T.yaml, hash: 'sha256:02cabec768f4b3cb8b6d03c135ce0d448ebc54609b306c100de853ad3d431b90'}
+  - {seq: 15, filename: KR6h0004_015-T.yaml, hash: 'sha256:ca811d10b022c2d669cc544943f17a370dc5e60eec2d24121519d77b2d5155a3'}
+  - {seq: 16, filename: KR6h0004_016-T.yaml, hash: 'sha256:4a564e74e85d242578cc2dc86cfcf031389d55b7be71b8dfddc262a177fc4ffe'}
+  - {seq: 17, filename: KR6h0004_017-T.yaml, hash: 'sha256:d8ea0316c28dd07cb12c316c893b268dbab4e6258de7c8416a1e526ba92f4996'}
+  - {seq: 18, filename: KR6h0004_018-T.yaml, hash: 'sha256:c0357016e646fae662ff5e71c862963d4c0468195cb9c6df6d2bb52881de21f6'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6h0004_000-T.markers.yaml, hash: 'sha256:1b599d21e24b6b16c27a3e263e75aece42b654a29331c96ffb85acf2369dac30'}
+  - {seq: 1, role: markers, filename: assets/KR6h0004_001-T.markers.yaml, hash: 'sha256:b59f12ccd6a16b29f4f66d39e44a9181bf21b5eac3d05b13203e5d044ec101e0'}
+  - {seq: 2, role: markers, filename: assets/KR6h0004_002-T.markers.yaml, hash: 'sha256:4ba1fb7cb71c62a4885e85126e5014fdd90624430059cde62f7a6e641689e7bb'}
+  - {seq: 3, role: markers, filename: assets/KR6h0004_003-T.markers.yaml, hash: 'sha256:587e3fe6c203c2288d6c6843efe78830c69496ed7ccd48c5b373075d1969e12a'}
+  - {seq: 4, role: markers, filename: assets/KR6h0004_004-T.markers.yaml, hash: 'sha256:b8f4ca3ab3e578499c0b4770c200ca28ec47948a243da446eb3ea5925dc220ef'}
+  - {seq: 5, role: markers, filename: assets/KR6h0004_005-T.markers.yaml, hash: 'sha256:829d661efbc0637ff9092ad9568d19be5c7eaf07385801422fd5e1acacffb9d0'}
+  - {seq: 6, role: markers, filename: assets/KR6h0004_006-T.markers.yaml, hash: 'sha256:a5a1f4c7fd9cf8f768991972b588e984052f9e902d0958b96a3070b19b6d5b78'}
+  - {seq: 7, role: markers, filename: assets/KR6h0004_007-T.markers.yaml, hash: 'sha256:8a1b592f5ade97d75dc56397d6b2ed2ce7eade7472bff90425f1cabc1ceeb7dd'}
+  - {seq: 8, role: markers, filename: assets/KR6h0004_008-T.markers.yaml, hash: 'sha256:e7f902df3d9a39c8fd69e4c8ac49c1c9d73035cf5b82c037bb4fba792e7c42db'}
+  - {seq: 9, role: markers, filename: assets/KR6h0004_009-T.markers.yaml, hash: 'sha256:c82497305c3d64348cfc741f7f7e2c071a3ff542fbb65236cc6b9a5c06a991f6'}
+  - {seq: 10, role: markers, filename: assets/KR6h0004_010-T.markers.yaml, hash: 'sha256:250524749e76a1028bb900c7a2250b76b24e863609525f858d080951e8ca659b'}
+  - {seq: 11, role: markers, filename: assets/KR6h0004_011-T.markers.yaml, hash: 'sha256:46cf1b5ce61dbe1f1429db2d354a802247f6a32b26838cf85661cd0633f55a51'}
+  - {seq: 12, role: markers, filename: assets/KR6h0004_012-T.markers.yaml, hash: 'sha256:a3d365aeddded737f6dfab6f22d23d3f53249a76a94d9511e027b5d13807857b'}
+  - {seq: 13, role: markers, filename: assets/KR6h0004_013-T.markers.yaml, hash: 'sha256:372dbaac8682e565c1c1775c50f51b83b524f3b14363ad60fcfa7e12e24d0335'}
+  - {seq: 14, role: markers, filename: assets/KR6h0004_014-T.markers.yaml, hash: 'sha256:542055dc8081bec9ed6177b89c73908ab38850015c25950f27bf70d52af27742'}
+  - {seq: 15, role: markers, filename: assets/KR6h0004_015-T.markers.yaml, hash: 'sha256:79c38eb7b4a55a6fce1422c42d3345d1486996916a8b1914310282ea82416496'}
+  - {seq: 16, role: markers, filename: assets/KR6h0004_016-T.markers.yaml, hash: 'sha256:07c716cfa16bc91086d5f7b1f55c632403a905bf0cf74b5a53a873d7198cdd7f'}
+  - {seq: 17, role: markers, filename: assets/KR6h0004_017-T.markers.yaml, hash: 'sha256:3e8652ff3b6f44e6c642a559b872db1e703963f99ff9a2aca0ecdeae047ecd97'}
+  - {seq: 18, role: markers, filename: assets/KR6h0004_018-T.markers.yaml, hash: 'sha256:ebd0d720d0833f019614d8246bdaac031e10d3c2f523cfa16a5d9e444545ab54'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6h0004_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3934
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第一'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6h0004_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 3921
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第二'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6h0004_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 4101
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第三'
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6h0004_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 3573
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第四'
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6h0004_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 2670
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第五'
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6h0004_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 2918
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第六'
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6h0004_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 3913
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第七'
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6h0004_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 3997
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第八'
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6h0004_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 4115
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第九'
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6h0004_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 4334
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第十'
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6h0004_T_011-juan-start
+    span:
+    - body
+    - 0
+    - 4105
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第十一'
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6h0004_T_012-juan-start
+    span:
+    - body
+    - 0
+    - 3570
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第十二'
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6h0004_T_013-juan-start
+    span:
+    - body
+    - 0
+    - 3034
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第十三'
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6h0004_T_014-juan-start
+    span:
+    - body
+    - 0
+    - 3239
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第十四'
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6h0004_T_015-juan-start
+    span:
+    - body
+    - 0
+    - 3276
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第十五'
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6h0004_T_016-juan-start
+    span:
+    - body
+    - 0
+    - 3570
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第十六'
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6h0004_T_017-juan-start
+    span:
+    - body
+    - 0
+    - 3268
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第十七'
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6h0004_T_018-juan-start
+    span:
+    - body
+    - 0
+    - 4142
+  label: '佛說海意菩薩所問淨印法門經
+
+    卷第十八'
+  type: juan
+  level: 1
+hash: sha256:34edad98e2ff256f002fce9c13533e8df3b48c8398b5263eaa1d7db00afe3243
